@@ -25,7 +25,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.7.0",
     "glob": "^11.0.0",
-    "simple-git": "^3.25.0",
+    "simple-git": "^3.36.0",
     "zod": "^3.23.0"
   },
   "devDependencies": {
